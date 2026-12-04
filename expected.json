@@ -1,0 +1,8 @@
+[
+  {
+    "path": "/firingPlan/targetCone",
+    "label": "Target cone",
+    "control": "numericEdit",
+    "binding": "$record.firing.targetCone"
+  }
+]
