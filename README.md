@@ -1,5 +1,7 @@
 # xfa-field-list
 
+English · [简体中文](README.zh-CN.md) · [Deutsch](README.de.md)
+
 I use this script to find the field name behind a caption in an XFA form. It opens a local PDF for reading, extracts the XFA packet named `template` and prints a UTF-8 JSON array in template order. Each row contains the field path, plain text caption, control type and explicit binding reference. The script skips the packet that holds filled values.
 
 ## Run the example
